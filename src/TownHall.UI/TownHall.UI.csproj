@@ -26,7 +26,6 @@
     <TrimmerRootAssembly Include="TownHall.Api" />
     <TrimmerRootAssembly Include="MudBlazor" />
     <TrimmerRootAssembly Include="MessagePack" />
-    <TrimmerRootAssembly Include="MessagePack.Annotations" />
   </ItemGroup>
 
   <ItemGroup>
